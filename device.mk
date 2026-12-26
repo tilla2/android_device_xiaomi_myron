@@ -13,6 +13,10 @@ $(call inherit-product, device/xiaomi/sm8850-common/common.mk)
 PRODUCT_PACKAGES += \
     init.recovery.myron.rc
 
+# Audio overrides (must precede vendor makefile for first-entry-wins)
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/audio/odm/mixer_paths_canoe_mtp.xml:$(TARGET_COPY_OUT_ODM)/etc/audio/sku_canoe/mixer_paths_canoe_mtp.xml
+
 # Get non-open-source specific aspects
 $(call inherit-product, vendor/xiaomi/myron/myron-vendor.mk)
 
@@ -79,9 +83,6 @@ PRODUCT_PACKAGES += \
     SystemUIResMyron \
     WifiOverlayMyron \
     WifiOverlayMyronCN
-
-# Udfps
-TARGET_HAS_UDFPS := true
 
 # Novatek D2 DQE & firmware
 PRODUCT_COPY_FILES += \
