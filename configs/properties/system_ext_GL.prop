@@ -1,1 +1,5 @@
 ro.product.marketname=POCO F8 Ultra
+
+# EEA units on GL hardware: layer EEA props on top of the GL base.
+# init silently skips this import when the file for the given ptcountrycode does not exist.
+import /system_ext/etc/system_ext_GL_${ro.boot.ptcountrycode}.prop

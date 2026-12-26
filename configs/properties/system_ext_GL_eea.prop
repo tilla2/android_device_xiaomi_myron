@@ -1,0 +1,3 @@
+# EEA overlay for GL-hardware myron units (ro.boot.hwc=GL + ro.boot.ptcountrycode=eea).
+# No EEA-specific system_ext properties are needed today (marketname is identical
+# across global and EEA). Anchor for future use.

@@ -4,3 +4,7 @@ ro.product.odm.model=25102PCBEG
 ro.product.odm.name=myron_global
 ro.vendor.radio.build_region=global
 vendor.usb.product_string=POCO F8 Ultra
+
+# EEA units on GL hardware: layer EEA props on top of the GL base.
+# init silently skips this import when the file for the given ptcountrycode does not exist.
+import /odm/etc/odm_GL_${ro.boot.ptcountrycode}.prop

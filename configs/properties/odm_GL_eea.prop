@@ -1,0 +1,6 @@
+# EEA overlay for GL-hardware myron units (ro.boot.hwc=GL + ro.boot.ptcountrycode=eea).
+# Imported after odm_GL.prop; init's boot-default load is last-write-wins for duplicate
+# keys, so this overrides the GL values. ro.product.property_source_order (odm first)
+# resolves the unqualified ro.product.* props from the odm namespace, which is what makes
+# ro.product.name report myron_eea on EEA hardware.
+ro.product.odm.name=myron_eea
